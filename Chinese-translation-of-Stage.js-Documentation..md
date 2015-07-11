@@ -262,8 +262,8 @@ bar.pin({
 [就是这个图的地址，不知道为什么粘不上来](http://mail.126.com/js6/s?func=mbox:getMessageData&sid=NBPOkbgRXpguTkgqxdRRNgMHkCchaxVk&mid=89:1tbiWQsjGFPI--lkpAAAs0&part=3)
 
 
-Following shortcut methods are also available for setting pinning values.
-下边的简写形式的方法也可以用来设置销值。
+Following shortcut methods are also available for setting pinning values.   
+下边的简写形式的方法也可以用来设置销值。   
 
 ```
 foo.size(width, height);
