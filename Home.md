@@ -1,4 +1,2 @@
-*Documentation in English is available on [project website](http://piqnt.com/stage.js/).*
-
-#### Community Translations
+##### [Documentation and examples](http://piqnt.com/stage.js/)
 ##### [[中文手册]]
