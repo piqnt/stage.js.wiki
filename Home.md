@@ -1,2 +1,2 @@
-##### [Documentation and examples](http://piqnt.com/stage.js/)
+##### [Usage and API Docs](https://github.com/shakiba/stage.js)
 ##### [[中文手册]]
